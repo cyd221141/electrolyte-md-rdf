@@ -1,0 +1,12 @@
+{
+  "topology": "initial.pdb",
+  "trajectory": "production.dcd",
+  "centers": [0],
+  "selections": {"ether_O": [1], "carbonyl_O": [2], "triazine_N": [], "anion_O": [3]},
+  "molecule_ids": [0, 1, 2, 3],
+  "start": 0,
+  "stride": 1,
+  "rmax_A": 8,
+  "bin_A": 0.05,
+  "cutoff_A": 3
+}

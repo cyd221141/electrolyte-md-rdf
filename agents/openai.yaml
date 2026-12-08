@@ -1,0 +1,4 @@
+interface:
+  display_name: "电解液MD与RDF工作流"
+  short_description: "聚合物与液态电解液MD、RDF及离子配位数核验和可复现科研绘图"
+  default_prompt: "使用 $electrolyte-md-rdf，核对我的配方或已有轨迹，完成MD、RDF与配位数分析并交付可复现结果。"

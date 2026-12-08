@@ -1,0 +1,14 @@
+{
+  "components": [{"path": "components/reviewed_neutral_component.json", "count": 100}],
+  "box_A": 40,
+  "seed": 1729,
+  "dt_fs": 1,
+  "constrain_H": true,
+  "report_steps": 1000,
+  "pressure_bar": 1,
+  "stages": [
+    {"name": "settle", "ensemble": "NVT", "temperature_K": 298.15, "ns": 0.02},
+    {"name": "equilibrate", "ensemble": "NPT", "temperature_K": 298.15, "ns": 2},
+    {"name": "production", "ensemble": "NPT", "temperature_K": 298.15, "ns": 2, "trajectory": true}
+  ]
+}
